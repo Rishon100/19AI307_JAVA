@@ -19,22 +19,38 @@
  ```
 /*
 Program to implement a IS-A RELATIONSHIP AND HAS-A RELATIONSHIP using Java
-Developed by: 
-RegisterNumber:  
+Developed by: V Rishon Anand
+RegisterNumber:  212224240135
 */
 ```
 
 ## Sourcecode.java:
+```
+class Animal {
+    public void eat() {
+        System.out.println("I can eat");
+    }
+}
 
+class Person extends Animal {
+    public void name() {
+        System.out.println("My name is Rohu");
+    }
+}
 
-
-
-
+public class Main extends Person {
+    public static void main(String[] args) {
+        Main obj = new Main();
+        obj.name();
+        obj.eat();
+    }
+}
+```
 
 
 ## OUTPUT:
 
-
+![image](https://github.com/user-attachments/assets/1846d70a-097b-4b4d-a830-f0f1da459732)
 
 ## RESULT:
 Thus the java program to find factorial of number using class and object concepts and apply the has-a relationship was executed successfully.
