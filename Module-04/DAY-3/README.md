@@ -27,21 +27,51 @@ To Create a Java program to implement super keyword in constructor.
  ```
 /*
 Program to implement a Constructor Chaining using Java
-Developed by: 
-RegisterNumber:  
+Developed by: V Rishon Anand
+RegisterNumber:  212224240135
 */
 ```
 
 ## Sourcecode.java:
 
+```
 
+class Gadgets {
 
+  void display()
+  {
+      System.out.println("I am a Gadget");
+  }
+}
 
+class Parrot extends Gadgets {
 
+void display()
+{
+    System.out.println("I am a Laptop");
+}
+void print()
+{
+    super.display();
+}
+  
+}
+
+public class Main {
+  public static void main(String[] args) {
+      
+      Parrot obj=new Parrot();
+      obj.display();
+      obj.print();
+  }
+}
+
+```
 
 
 ## OUTPUT:
 
+![image](https://github.com/user-attachments/assets/240c300f-e074-4f6e-ba85-ca586e2ca81c)
 
 
 ## RESULT:
