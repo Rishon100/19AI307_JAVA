@@ -25,20 +25,42 @@
  ```
 /*
 Program to implement a Thread concepts using Java
-Developed by: 
-RegisterNumber:  
+Developed by: V Rishon Anand
+RegisterNumber: 212224240135 
 */
 ```
 
 ## Sourcecode.java:
 
-
+```
+import java.util.*;
+public class A implements Runnable
+{
+public void run()
+{
+  System.out.println(Thread.currentThread()); // This method is static.
+}
+public static void main(String[] args) 
+{
+ A a = new A();
+ Scanner sc=new Scanner(System.in);
+ String thname=sc.nextLine();
+ Thread t = new Thread(a, thname);
+ t.setPriority(2); // Setting the priority of thread.
+ System.out.println("Priority of Thread: " +t.getPriority());
+ System.out.println("Name of Thread: " +t.getName());
+ t.start();
+  }
+}
+```
 
 
 
 
 
 ## OUTPUT:
+
+![image](https://github.com/user-attachments/assets/05043c7e-898b-4157-8cb7-090bf7643b1c)
 
 
 
