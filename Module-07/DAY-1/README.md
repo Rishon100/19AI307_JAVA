@@ -24,20 +24,42 @@
  ```
 /*
 Program to implement a Exception Handling-Run Time Exception using Java
-Developed by: 
-RegisterNumber:  
+Developed by: V Rishon Anand
+RegisterNumber:  212224240135
 */
 ```
 
 ## Sourcecode.java:
 
+```
+import java.util.*;
 
+public class HelloWorld{
 
+        void sum(int a,int b){
+    System.out.println(a+b);
+   }
+  void sum(double a,double b){
+    System.out.println(a+b);
+  }
 
-
-
-
+  public static void main(String []args)
+    {
+  HelloWorld obj=new HelloWorld();
+  Scanner sc=new Scanner(System.in);
+  int a=sc.nextInt();
+  int b=sc.nextInt();
+  double c=sc.nextDouble();
+  double d=sc.nextDouble();
+  obj.sum(a,b);
+  obj.sum(c,d);
+     }
+}
+```
 ## OUTPUT:
+
+![Image](https://github.com/user-attachments/assets/3d5e4e80-85d4-43cf-970b-668e4a09adf3)
+
 
 
 
