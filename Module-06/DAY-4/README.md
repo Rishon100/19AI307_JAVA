@@ -15,20 +15,28 @@
  ```
 /*
 Program to implement a Packages using Java
-Developed by: 
-RegisterNumber:  
+Developed by: V Rishon Anand
+RegisterNumber:  212224240135
 */
 ```
 
 ## Sourcecode.java:
+```
+{
+package com.example.app;
 
+import com.example.constants.Constants;
 
-
-
-
-
-
+public class MyApp {
+    public static void main(String[] args) {
+        int sumValue = Constants.SUM;
+        System.out.println("The value of SUM is: " + sumValue);
+    }
+}
+```
 ## OUTPUT:
+
+![Image](https://github.com/user-attachments/assets/c967fc40-581f-47ef-b84b-c814b9fb6871)
 
 
 
