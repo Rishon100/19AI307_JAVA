@@ -22,8 +22,8 @@ To Create a java program to retrieve the key and value from hashtable for all in
  ```
 /*
 Program to implement a JAVA MAP & HASHMAP AND HASHTABLE using Java
-Developed by: 
-RegisterNumber:  
+Developed by: V Rishon Anand
+RegisterNumber:  212224240135
 */
 ```
 
