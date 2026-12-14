@@ -24,14 +24,29 @@ RegisterNumber:  212224240135
 ```
 
 ## Sourcecode.java:
+```
+import java.util.Scanner;
+public class Main {
+	public static void main(String[] args)
+	{
+    	// Here str is a string object
+   	Scanner sc = new Scanner(System.in);  // Create a Scanner object
+   	String str = sc.nextLine();
 
-
-
-
-
+ 
+    	System.out.println(
+        	"The size of "
+        	+ "the String is "
+        	+ str.length());
+	}
+}
+```
 
 
 ## OUTPUT:
+
+![image](https://github.com/user-attachments/assets/4182d974-4794-4220-94a1-2db096882f0b)
+
 
 
 
