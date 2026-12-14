@@ -19,21 +19,33 @@
  ```
 /*
 Program to implement a ARRAY LIST using Java
-Developed by: 
-RegisterNumber:  
+Developed by: V Rishon Anand
+RegisterNumber:  212224240135
 */
 ```
 
 ## Sourcecode.java:
 
+```
+import java.util.*;
 
-
-
-
-
-
+public class Main { 
+  public static void main(String[] args) { 
+    ArrayList<Integer> myNumbers = new ArrayList<Integer>();
+    Scanner sc=new Scanner(System.in);
+    int n=sc.nextInt();
+    for(int i=0;i<n;i++)
+    {
+    myNumbers.add(sc.nextInt());
+    }
+    for (int i : myNumbers) {
+      System.out.println(i);
+    }
+  } 
+}
+```
 ## OUTPUT:
-
+![image](https://github.com/user-attachments/assets/5c77595c-4d84-4e2e-b9c2-b62a35f9faff)
 
 
 ## RESULT:
