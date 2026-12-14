@@ -17,12 +17,42 @@ To create a java program to write data using ByteArrayOutputStream.
  ```
 /*
 Program to implement a BYTE ARRAY I/O using Java
-Developed by: 
-RegisterNumber:  
+Developed by: V Rishon Anand
+RegisterNumber:  212224240135
 */
 ```
 
 ## Sourcecode.java:
+```
+import java.io.*;
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+
+    
+     Scanner sc=new Scanner(System.in);
+     String data =sc.nextLine();
+    try {
+      // Creates an output stream
+      ByteArrayOutputStream out = new ByteArrayOutputStream();
+      byte[] array = data.getBytes();
+
+      // Writes data to the output stream
+      out.write(array,3,6);
+
+      // Retrieves data from the output stream in string format
+      String streamData = out.toString();
+      System.out.println("Original data: " + data);
+      System.out.println("Output stream: " + streamData);
+      out.close();
+    }
+
+    catch(Exception e) {
+      e.getStackTrace();
+    }
+  }
+}
+```
 
 
 
@@ -31,6 +61,8 @@ RegisterNumber:
 
 
 ## OUTPUT:
+
+![Image](https://github.com/user-attachments/assets/6517094e-7b99-433f-988e-1340dd8ff7f2)
 
 
 
