@@ -28,32 +28,31 @@ RegisterNumber:  212224240135
 ```
 
 ## Sourcecode.java:
-
 ```
-import java.util.*;
-public class Exercise2 {
-  public static void main(String[] args) {
+import java.util.*;  
+public class Mapp{  
+ public static void main(String args[]){ 
+     
+  HashMap<Integer,String> map=new HashMap<Integer,String>(); 
   Scanner sc=new Scanner(System.in);
+  
   int size=sc.nextInt();
-  TreeSet<Integer> tree_set = new TreeSet<Integer>();
   for(int i=0;i<size;i++)
   {
-  tree_set.add(sc.nextInt());
-  }
+  Integer a=sc.nextInt();
+  String b=sc.next();
+  map.put(a,b);  
+  } 
  
-  for (Integer element : tree_set) {
-    System.out.println(element);
-    }
- }
+  for(Map.Entry m:map.entrySet()){  
+   System.out.println(m.getKey()+" "+m.getValue());  
+  }  
+ }  
 }
 ```
-
-
-
-
-
 ## OUTPUT:
-![image](https://github.com/user-attachments/assets/8e05618e-4df4-4551-8910-3eaa8eb619f4)
+
+![Image](https://github.com/user-attachments/assets/a51b1408-e4eb-4874-a8b8-cf0c7806de71)
 
 
 ## RESULT:
